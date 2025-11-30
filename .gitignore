@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.class
+.venv/
+venv/
+env/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Distribuição / Builds
+build/
+dist/
+*.egg-info/
+
+# Modelos de IA (Arquivos pesados - Usar Git LFS se necessário)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.h5
+models/
+
+# Dados (Geralmente não comitados por questões de privacidade/tamanho)
+data/
+
+# IDEs e Editores
+.vscode/
+.idea/
+*.swp
+
+# Scripts de geração de dataset
+dataset_generator.py
+
+# Notebooks temporários ou de rascunho
+notebooks/draft_*.ipynb
+
+# Markdown temporário
+draft_*.md

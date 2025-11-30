@@ -1,0 +1,9 @@
+pandas
+scikit-learn
+torch
+transformers
+datasets
+gradio
+nltk
+numpy
+accelerate>=0.26.0
